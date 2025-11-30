@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_app_gradient"
+    tools:context=".SeatSelectionActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:gravity="center_horizontal">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="45dp"
+                android:layout_marginBottom="24dp">
+
+                <ImageView
+                    android:id="@+id/btn_back_seat"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@android:drawable/ic_menu_revert"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_input"
+                    app:tint="@color/white"
+                    android:layout_centerVertical="true"/>
+
+                <TextView
+                    android:id="@+id/tv_movie_title_seat"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Judul Film"
+                    android:textColor="@color/white"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_centerInParent="true"/>
+            </RelativeLayout>
+
+            <View
+                android:layout_width="300dp"
+                android:layout_height="4dp"
+                android:background="@color/primary_maroon"
+                android:layout_marginBottom="8dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Layar Bioskop"
+                android:textColor="@color/text_hint"
+                android:textSize="12sp"
+                android:layout_marginBottom="30dp"/>
+
+            <GridLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:columnCount="7"
+                android:rowCount="3"
+                android:useDefaultMargins="true">
+
+                <TextView
+                    android:id="@+id/seatA1"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="A1" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatA2"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="A2" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatA3"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="A3" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+
+                <View android:layout_width="20dp" android:layout_height="45dp"/>
+
+                <TextView
+                    android:id="@+id/seatA4"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="A4" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatA5"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="A5" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatA6"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="A6" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+
+                <TextView
+                    android:id="@+id/seatB1"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="B1" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatB2"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="B2" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatB3"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="B3" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+
+                <View android:layout_width="20dp" android:layout_height="45dp"/>
+
+                <TextView
+                    android:id="@+id/seatB4"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="B4" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatB5"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="B5" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatB6"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="B6" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+
+                <TextView
+                    android:id="@+id/seatC1"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="C1" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatC2"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="C2" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatC3"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="C3" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+
+                <View android:layout_width="20dp" android:layout_height="45dp"/>
+
+                <TextView
+                    android:id="@+id/seatC4"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="C4" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatC5"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="C5" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+                <TextView
+                    android:id="@+id/seatC6"
+                    android:layout_width="45dp" android:layout_height="45dp"
+                    android:background="@drawable/seat_available"
+                    android:text="C6" android:gravity="center" android:textColor="@color/white"
+                    android:layout_margin="4dp" android:clickable="true" android:focusable="true"/>
+
+            </GridLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1E1E1E"
+        android:padding="16dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total Harga:"
+                android:textColor="@color/text_hint"
+                android:textSize="16sp"/>
+            <TextView
+                android:id="@+id/tv_total_price"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rp 0"
+                android:gravity="end"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+        <Button
+            android:id="@+id/btn_checkout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Beli Tiket"
+            android:backgroundTint="@color/primary_maroon"
+            android:textColor="@color/white"
+            android:textStyle="bold"/>
+    </LinearLayout>
+</LinearLayout>

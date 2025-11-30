@@ -1,0 +1,17 @@
+package com.example.cinemabookingapp.api
+
+import retrofit2.Retrofit
+import retrofit2.converter.gson.GsonConverterFactory
+
+object TmdbClient {
+    private const val BASE_URL = "https://api.themoviedb.org/3/"
+
+    val instance: TmdbApiService by lazy {
+        val retrofit = Retrofit.Builder()
+            .baseUrl(BASE_URL)
+            .addConverterFactory(GsonConverterFactory.create())
+            .build()
+
+        retrofit.create(TmdbApiService::class.java)
+    }
+}

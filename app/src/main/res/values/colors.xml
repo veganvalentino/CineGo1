@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="background_dark">#121212</color>
+
+    <color name="text_hint">#80FFFFFF</color>
+
+    <color name="primary_maroon">#872341</color>
+    <color name="gradient_start">#872341</color>
+
+    <color name="gradient_end">#121212</color>
+</resources>
